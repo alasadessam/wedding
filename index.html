@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>دعوة زفاف عصام و ابتسام — 26 / 06 / 2026</title>
+<meta name="description" content="بِكُلِّ الفَرَح ندعوكم لِحُضور حَفل زِفاف عصام و ابتسام — الجمعة 26 يونيو 2026" />
+<meta property="og:title" content="دعوة زفاف عصام و ابتسام" />
+<meta property="og:description" content="يَتشرّفُ العَروسانِ بِدعوتِكُم لِمُشارَكَتِهم أجمَلَ لَيالي العُمر" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Great+Vibes&family=Tajawal:wght@400;500;700&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="three-canvas"></canvas>
+
+<div class="cursor"></div>
+<div class="cursor-dot"></div>
+
+<!-- شريط التقدّم -->
+<div class="progress"><div class="progress-bar" id="progressBar"></div></div>
+
+<!-- مؤشّر الصفحات -->
+<div class="page-indicator">
+  <span id="pageNum">1</span> / <span id="pageTotal">8</span>
+</div>
+
+<!-- أزرار التنقل -->
+<button class="nav-btn prev" id="prevBtn" aria-label="السابق">›</button>
+<button class="nav-btn next" id="nextBtn" aria-label="التالي">‹</button>
+
+<!-- زر الموسيقى -->
+<button id="musicBtn" class="music-btn" aria-label="موسيقى"><span class="note">♪</span></button>
+
+<!-- نقاط جانبية -->
+<ul class="dots" id="dots"></ul>
+
+<!-- ============== الصفحات ============== -->
+<main id="deck" class="deck">
+
+  <!-- 1 — المظروف -->
+  <section class="page active" data-anim="envelope">
+    <div class="env-stage">
+      <div class="envelope" id="envelope">
+        <div class="env-back"></div>
+        <div class="env-letter">
+          <div class="seal-mini">E&I</div>
+          <p class="env-text">دعوة مُباركة</p>
+          <p class="env-sub">اضغطي لِفَتح الدعوة</p>
+        </div>
+        <div class="env-front"></div>
+        <div class="env-flap" id="envFlap">
+          <div class="wax">♥</div>
+        </div>
+      </div>
+    </div>
+    <div class="page-inner cover-min">
+      <p class="eyebrow">دعوة زفاف</p>
+      <h1 class="title shimmer">عصام &amp; ابتسام</h1>
+      <p class="subtitle">٢٦ / ٠٦ / ٢٠٢٦</p>
+      <button class="cta" id="openEnv">✨ افتح الدعوة</button>
+    </div>
+  </section>
+
+  <!-- 2 — الترحيب -->
+  <section class="page" data-anim="fade-zoom">
+    <div class="page-inner">
+      <span class="eyebrow">بِسمِ اللهِ الرّحمن الرّحيم</span>
+      <p class="ayah">«وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً»</p>
+      <p class="lead">
+        بِكُلِّ الفَرَحِ والسُّرور، يَتَشَرَّفُ العَروسانِ بِدَعوتِكُم
+        لِمُشارَكَتِهِم أجمَلَ لَحَظاتِ العُمرِ، في لَيلَةٍ يَكتَمِلُ فيها نِصفُ الدّين.
+      </p>
+      <div class="hint">↶ اسحبي أو اضغطي للتالي</div>
+    </div>
+  </section>
+
+  <!-- 3 — العروسان -->
+  <section class="page" data-anim="names">
+    <div class="page-inner center-all">
+      <span class="eyebrow center">العَريسانِ السَّعيدان</span>
+      <div class="names-3d">
+        <div class="name-card left">
+          <div class="ring-ico">♔</div>
+          <p class="role">العريس</p>
+          <h2 class="name script">عصام</h2>
+        </div>
+        <div class="heart-link">
+          <div class="heart-pulse">♥</div>
+        </div>
+        <div class="name-card right">
+          <div class="ring-ico">♕</div>
+          <p class="role">العروس</p>
+          <h2 class="name script">ابتسام</h2>
+        </div>
+      </div>
+      <p class="lead center">قَلبانِ التَقَيا… ووَعدٌ يَكتَمِل</p>
+    </div>
+  </section>
+
+  <!-- 4 — التاريخ -->
+  <section class="page" data-anim="date-reveal">
+    <div class="page-inner center-all">
+      <span class="eyebrow center">مَوعِدُ الفَرَح</span>
+      <h2 class="h2 center">احفَظوا التاريخ</h2>
+      <div class="date-card">
+        <div class="d-day">الجمعة</div>
+        <div class="d-num">26</div>
+        <div class="d-month">يونيو ٢٠٢٦</div>
+        <div class="d-time">⏰ ٩:٠٠ مَساءً</div>
+      </div>
+      <!-- العدّ التنازلي -->
+      <div class="countdown" id="countdown">
+        <div><span id="cd-d">--</span><small>يوم</small></div>
+        <div><span id="cd-h">--</span><small>ساعة</small></div>
+        <div><span id="cd-m">--</span><small>دقيقة</small></div>
+        <div><span id="cd-s">--</span><small>ثانية</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 — المكان -->
+  <section class="page" data-anim="venue">
+    <div class="page-inner center-all">
+      <span class="eyebrow center">مَكانُ الحَفل</span>
+      <h2 class="h2 center">قاعَةُ الأفراح الكُبرى</h2>
+      <div class="venue-card">
+        <div class="venue-ico">🏛️</div>
+        <p class="venue-name">قاعة لُؤلُؤة الفَرَح</p>
+        <p class="venue-addr">المملكة العربية السعودية — الرّياض، حيّ الياسمين</p>
+        <a class="cta sm" id="mapBtn" href="https://www.google.com/maps/search/?api=1&query=Riyadh+Al+Yasmin" target="_blank" rel="noopener">📍 الموقع على الخريطة</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 — البرنامج -->
+  <section class="page" data-anim="timeline">
+    <div class="page-inner">
+      <span class="eyebrow center">بَرنامج اللّيلة</span>
+      <h2 class="h2 center">سَهرَةٌ لا تُنسى</h2>
+      <div class="timeline">
+        <div class="t-item"><div class="t-dot"></div><h4>٩:٠٠ م — استِقبال الضّيوف</h4><p>قهوة عَربيّة وتَمر وعِطر الورد.</p></div>
+        <div class="t-item"><div class="t-dot"></div><h4>٩:٤٥ م — دُخول العَروسَين</h4><p>تَحتَ ضَوء النّجوم وعَزفٍ هادئ.</p></div>
+        <div class="t-item"><div class="t-dot"></div><h4>١٠:٣٠ م — قَطعُ كَعكَة الفَرَح</h4><p>وتَبادُل الخَواتم والتَّهاني.</p></div>
+        <div class="t-item"><div class="t-dot"></div><h4>١١:٠٠ م — العَشاء</h4><p>مائدةٌ مُتنوّعة بأشهى الأطباق.</p></div>
+        <div class="t-item"><div class="t-dot"></div><h4>١٢:٠٠ ص — حَفلٌ ورَقَصاتٌ شَعبيّة</h4><p>وصُورٌ تَذكاريّة مع العَروسَين.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 — تأكيد الحضور / RSVP -->
+  <section class="page" data-anim="rsvp">
+    <div class="page-inner center-all">
+      <span class="eyebrow center">تأكيدُ الحُضور</span>
+      <h2 class="h2 center">شَرَفُنا حُضورُكم</h2>
+      <p class="lead center">يُسعِدُنا أن تُؤكِّدوا لنا الحُضور لِنَضمَنَ لَكم أجمَلَ استِقبال.</p>
+      <form class="rsvp-form" id="rsvpForm" onsubmit="return false">
+        <input type="text" id="rsvpName" placeholder="الاسم الكريم" required>
+        <select id="rsvpStatus" required>
+          <option value="">حالة الحضور</option>
+          <option value="نعم سأحضر بإذن الله">نعم، سأحضر بإذن الله 💐</option>
+          <option value="للأسف لن أستطيع الحضور">للأسف لن أستطيع الحضور 🌹</option>
+        </select>
+        <input type="number" id="rsvpCount" placeholder="عدد المرافقين" min="0" max="20">
+        <textarea id="rsvpMsg" placeholder="كلمةٌ للعَروسَين ✨" rows="3"></textarea>
+        <button class="cta" id="rsvpBtn">📲 إرسال عبر واتساب</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- 8 — الختام -->
+  <section class="page" data-anim="finale">
+    <div class="page-inner center-all">
+      <div class="seal">
+        <div class="seal-letters">E<span class="heart-icon">♥</span>I</div>
+        <p class="seal-text">عصام &amp; ابتسام — ٢٦ / ٠٦ / ٢٠٢٦</p>
+      </div>
+      <h2 class="h2 script">حُضورُكُم أجمَلُ هَدِيَّة</h2>
+      <p class="lead center">
+        نَدعو اللهَ أن يَجمَعَنا بِكُم في لَيلَةٍ تَبقى في الذّاكِرة،
+        وأن يَكتُبَ لَنا ولَكُم دَوامَ الأفراحِ والمَسرَّات.
+      </p>
+      <div class="finale-actions">
+        <button class="cta" id="shareBtn">🔗 شارِك الدعوة</button>
+        <button class="cta ghost" id="replayBtn">↻ من البِداية</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- قلوب متطايرة -->
+<div class="burst-layer" id="burstLayer"></div>
+
+<script type="importmap">
+{ "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js" } }
+</script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
